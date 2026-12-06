@@ -1,70 +1,14 @@
 {
   "meta": {
     "version": 2,
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-07",
     "note": "1件＝1チェーン。公式情報で確認した内容のみ。調べた日付は各チェーンの checkedAt。",
     "sourcePolicy": "sources[].via がある項目は、公式ページをクラウドから直接閲覧できず、検索結果の抜粋で確認したもの",
     "autoUpdate": {
-      "at": "2026-12-05T21:43:08.917Z",
-      "date": "2026-12-06",
+      "at": "2026-12-06T21:43:03.902Z",
+      "date": "2026-12-07",
       "checked": 85,
-      "changed": [
-        {
-          "where": "資生堂オンラインストア（リーベイツ）",
-          "from": {
-            "rate": 10,
-            "basis": "tax_excluded"
-          },
-          "to": {
-            "rate": 9,
-            "basis": "tax_excluded"
-          }
-        },
-        {
-          "where": "オリーブヤング公式ストア（リーベイツ）",
-          "from": {
-            "rate": 7.5,
-            "basis": "tax_excluded"
-          },
-          "to": {
-            "rate": 2.5,
-            "basis": "tax_excluded"
-          }
-        },
-        {
-          "where": "Apple公式サイト（リーベイツ）",
-          "from": {
-            "rate": 5,
-            "basis": "tax_excluded"
-          },
-          "to": {
-            "rate": 4,
-            "basis": "tax_excluded"
-          }
-        },
-        {
-          "where": "楽天トラベル（リーベイツ）",
-          "from": {
-            "rate": 3,
-            "basis": "tax_excluded"
-          },
-          "to": {
-            "rate": 2.5,
-            "basis": "tax_excluded"
-          }
-        },
-        {
-          "where": "エクスペディア（ホテル）（リーベイツ）",
-          "from": {
-            "rate": 15.5,
-            "basis": "tax_excluded"
-          },
-          "to": {
-            "rate": 12.5,
-            "basis": "tax_excluded"
-          }
-        }
-      ],
+      "changed": [],
       "issues": [
         {
           "where": "大丸松坂屋オンラインストア",
@@ -307,7 +251,7 @@
         {
           "title": "dポイントクラブ：加盟店ページ",
           "url": "https://dpoint.docomo.ne.jp/static/store/65972/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "PayPay：使えるお店（主なご利用可能店舗）",
@@ -338,7 +282,7 @@
           "checkedAt": "2026-11-13"
         }
       ],
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "coupons": []
     },
     {
@@ -632,7 +576,7 @@
         {
           "title": "dポイントクラブ：加盟店ページ",
           "url": "https://dpoint.docomo.ne.jp/static/store/70765/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "PayPay：使えるお店（主なご利用可能店舗）",
@@ -668,7 +612,7 @@
           "checkedAt": "2026-11-13"
         }
       ],
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "coupons": []
     },
     {
@@ -776,7 +720,7 @@
         {
           "title": "dポイントクラブ：加盟店ページ",
           "url": "https://dpoint.docomo.ne.jp/static/store/263200/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "PayPay：使えるお店（主なご利用可能店舗）",
@@ -812,7 +756,7 @@
           "checkedAt": "2026-11-13"
         }
       ],
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "coupons": []
     },
     {
@@ -926,7 +870,7 @@
         {
           "title": "Vポイント：提携先ページ",
           "url": "https://t-point.tsite.jp/store/list/welcia/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "dポイントクラブ：加盟店ページ",
@@ -956,7 +900,7 @@
           "checkedAt": "2026-11-13"
         }
       ],
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "coupons": []
     },
     {
@@ -1202,7 +1146,7 @@
         {
           "title": "dポイントクラブ：加盟店ページ",
           "url": "https://dpoint.docomo.ne.jp/static/store/329564/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "PayPay：使えるお店（主なご利用可能店舗）",
@@ -1221,7 +1165,7 @@
           "checkedAt": "2026-11-13"
         }
       ],
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "coupons": []
     },
     {
@@ -1362,12 +1306,12 @@
         {
           "title": "楽天ポイントカード：加盟店ページ",
           "url": "https://pointcard.rakuten.co.jp/partner/kfc/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "Vポイント：提携先ページ",
           "url": "https://t-point.tsite.jp/store/list/kfc/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "三井住友銀行：OliveのVポイント還元率（対象のコンビニ・飲食店）",
@@ -1401,7 +1345,7 @@
           "checkedAt": "2026-11-13"
         }
       ],
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "coupons": []
     },
     {
@@ -1537,12 +1481,12 @@
         {
           "title": "楽天ポイントカード：加盟店ページ",
           "url": "https://pointcard.rakuten.co.jp/partner/yoshinoya/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "Vポイント：提携先ページ",
           "url": "https://t-point.tsite.jp/store/list/yoshinoya/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "三井住友銀行：OliveのVポイント還元率（対象のコンビニ・飲食店）",
@@ -1576,7 +1520,7 @@
           "checkedAt": "2026-11-13"
         }
       ],
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "coupons": [
         {
           "service": "vpoint",
@@ -1669,7 +1613,7 @@
         {
           "title": "dポイントクラブ：加盟店ページ",
           "url": "https://dpoint.docomo.ne.jp/static/store/164872/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "PayPay：使えるお店（主なご利用可能店舗）",
@@ -1688,7 +1632,7 @@
           "checkedAt": "2026-11-13"
         }
       ],
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "coupons": []
     },
     {
@@ -1835,17 +1779,17 @@
         {
           "title": "楽天ポイントカード：加盟店ページ",
           "url": "https://pointcard.rakuten.co.jp/partner/sukiya/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "Vポイント：提携先ページ",
           "url": "https://t-point.tsite.jp/store/list/sukiya/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "dポイントクラブ：加盟店ページ",
           "url": "https://dpoint.docomo.ne.jp/static/store/152636/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "三井住友銀行：OliveのVポイント還元率（対象のコンビニ・飲食店）",
@@ -1880,7 +1824,7 @@
           "checkedAt": "2026-11-13"
         }
       ],
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "coupons": [
         {
           "service": "vpoint",
@@ -2119,12 +2063,12 @@
         {
           "title": "楽天ポイントカード：加盟店ページ",
           "url": "https://pointcard.rakuten.co.jp/partner/skylark_gusto/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "Vポイント：提携先ページ",
           "url": "https://t-point.tsite.jp/store/list/gusto/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "三井住友銀行：OliveのVポイント還元率（対象のコンビニ・飲食店）",
@@ -2150,7 +2094,7 @@
         {
           "title": "dポイントクラブ：加盟店ページ",
           "url": "https://dpoint.docomo.ne.jp/static/store/83658/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "ドコモ：d払い＋dポイントカード提示でダブルでたまる",
@@ -2164,7 +2108,7 @@
           "checkedAt": "2026-11-13"
         }
       ],
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "coupons": [
         {
           "service": "vpoint",
@@ -2318,12 +2262,12 @@
         {
           "title": "楽天ポイントカード：加盟店ページ",
           "url": "https://pointcard.rakuten.co.jp/partner/skylark_bamiyan/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "Vポイント：提携先ページ",
           "url": "https://t-point.tsite.jp/store/list/bamiyan/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "三井住友銀行：OliveのVポイント還元率（対象のコンビニ・飲食店）",
@@ -2349,7 +2293,7 @@
         {
           "title": "dポイントクラブ：加盟店ページ",
           "url": "https://dpoint.docomo.ne.jp/static/store/83662/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "ドコモ：d払い＋dポイントカード提示でダブルでたまる",
@@ -2363,7 +2307,7 @@
           "checkedAt": "2026-11-13"
         }
       ],
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "coupons": [
         {
           "service": "vpoint",
@@ -2490,12 +2434,12 @@
         {
           "title": "楽天ポイントカード：加盟店ページ",
           "url": "https://pointcard.rakuten.co.jp/partner/skylark_jonathan/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "Vポイント：提携先ページ",
           "url": "https://t-point.tsite.jp/store/list/jonathan/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "三井住友銀行：OliveのVポイント還元率（対象のコンビニ・飲食店）",
@@ -2519,7 +2463,7 @@
           "checkedAt": "2026-11-13"
         }
       ],
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "coupons": [
         {
           "service": "vpoint",
@@ -3030,7 +2974,7 @@
         {
           "title": "Vポイント：提携先ページ",
           "url": "https://t-point.tsite.jp/store/list/doutor/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "三井住友銀行：OliveのVポイント還元率（対象のコンビニ・飲食店）",
@@ -3040,7 +2984,7 @@
         {
           "title": "dポイントクラブ：加盟店ページ",
           "url": "https://dpoint.docomo.ne.jp/static/store/8111/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "PayPay：使えるお店（主なご利用可能店舗）",
@@ -3059,7 +3003,7 @@
           "checkedAt": "2026-11-13"
         }
       ],
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "coupons": []
     },
     {
@@ -3167,7 +3111,7 @@
         {
           "title": "楽天ポイントカード：加盟店ページ",
           "url": "https://pointcard.rakuten.co.jp/partner/tullys/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "dポイントクラブ：加盟店ページ",
@@ -3196,7 +3140,7 @@
           "checkedAt": "2026-11-13"
         }
       ],
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "coupons": []
     },
     {
@@ -3403,12 +3347,12 @@
         {
           "title": "楽天ポイントカード：加盟店ページ",
           "url": "https://pointcard.rakuten.co.jp/partner/saint-marc/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "dポイントクラブ：加盟店ページ",
           "url": "https://dpoint.docomo.ne.jp/static/store/8113/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "PayPay：使えるお店（主なご利用可能店舗）",
@@ -3432,7 +3376,7 @@
           "checkedAt": "2026-11-13"
         }
       ],
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "coupons": []
     },
     {
@@ -3542,12 +3486,12 @@
         {
           "title": "楽天ポイントカード：加盟店ページ",
           "url": "https://pointcard.rakuten.co.jp/partner/misterdonut/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "dポイントクラブ：加盟店ページ",
           "url": "https://dpoint.docomo.ne.jp/static/store/263292/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "PayPay：使えるお店（主なご利用可能店舗）",
@@ -3577,7 +3521,7 @@
           "checkedAt": "2026-11-13"
         }
       ],
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "coupons": []
     },
     {
@@ -3864,17 +3808,17 @@
         {
           "title": "楽天ポイントカード：加盟店ページ",
           "url": "https://pointcard.rakuten.co.jp/partner/familymart/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "Vポイント：提携先ページ",
           "url": "https://t-point.tsite.jp/store/list/family/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "dポイントクラブ：加盟店ページ",
           "url": "https://dpoint.docomo.ne.jp/static/store/289914/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "ファミリーマート：ご利用可能な決済サービス",
@@ -3898,7 +3842,7 @@
           "checkedAt": "2026-11-13"
         }
       ],
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "coupons": []
     },
     {
@@ -4031,7 +3975,7 @@
         {
           "title": "dポイントクラブ：加盟店ページ",
           "url": "https://dpoint.docomo.ne.jp/static/store/7780/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "PayPay：使えるお店（主なご利用可能店舗）",
@@ -4044,7 +3988,7 @@
           "checkedAt": "2026-11-13"
         }
       ],
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "coupons": []
     },
     {
@@ -4180,17 +4124,17 @@
         {
           "title": "楽天ポイントカード：加盟店ページ",
           "url": "https://pointcard.rakuten.co.jp/partner/cocos/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "Vポイント：提携先ページ",
           "url": "https://t-point.tsite.jp/store/list/cocos/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "dポイントクラブ：加盟店ページ",
           "url": "https://dpoint.docomo.ne.jp/static/store/266766/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "三井住友銀行：OliveのVポイント還元率（対象のコンビニ・飲食店）",
@@ -4208,7 +4152,7 @@
           "checkedAt": "2026-11-13"
         }
       ],
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "coupons": [
         {
           "service": "vpoint",
@@ -4361,17 +4305,17 @@
         {
           "title": "楽天ポイントカード：加盟店ページ",
           "url": "https://pointcard.rakuten.co.jp/partner/skylark_syabuyo/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "Vポイント：提携先ページ",
           "url": "https://t-point.tsite.jp/store/list/syabuyo/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "dポイントクラブ：加盟店ページ",
           "url": "https://dpoint.docomo.ne.jp/static/store/208885/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "三井住友銀行：OliveのVポイント還元率（対象のコンビニ・飲食店）",
@@ -4395,7 +4339,7 @@
           "checkedAt": "2026-11-13"
         }
       ],
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "coupons": [
         {
           "service": "vpoint",
@@ -4524,17 +4468,17 @@
         {
           "title": "楽天ポイントカード：加盟店ページ",
           "url": "https://pointcard.rakuten.co.jp/partner/nakau/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "Vポイント：提携先ページ",
           "url": "https://t-point.tsite.jp/store/list/nakau/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "dポイントクラブ：加盟店ページ",
           "url": "https://dpoint.docomo.ne.jp/static/store/376810/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "PayPay：使えるお店（主なご利用可能店舗）",
@@ -4547,7 +4491,7 @@
           "checkedAt": "2026-11-13"
         }
       ],
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "coupons": [
         {
           "service": "vpoint",
@@ -4747,12 +4691,12 @@
         {
           "title": "楽天ポイントカード：加盟店ページ",
           "url": "https://pointcard.rakuten.co.jp/partner/saint-marc_kamakura-pasta/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "dポイントクラブ：加盟店ページ",
           "url": "https://dpoint.docomo.ne.jp/static/store/8124/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "楽天ペイ：使えるお店",
@@ -4760,7 +4704,7 @@
           "checkedAt": "2026-11-13"
         }
       ],
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "coupons": [
         {
           "service": "paypay",
@@ -4961,7 +4905,7 @@
         {
           "title": "楽天ポイントカード：加盟店ページ",
           "url": "https://pointcard.rakuten.co.jp/partner/eyecity/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "アイシティ：ポイントサービス",
@@ -4984,7 +4928,7 @@
           "checkedAt": "2026-11-13"
         }
       ],
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "coupons": []
     },
     {
@@ -5453,7 +5397,7 @@
         {
           "title": "楽天ポイントカード：加盟店ページ",
           "url": "https://pointcard.rakuten.co.jp/partner/kaldi/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "カルディ：クレジットカードは使えますか？（FAQ）",
@@ -5484,7 +5428,7 @@
           "checkedAt": "2026-11-13"
         }
       ],
-      "checkedAt": "2026-12-06"
+      "checkedAt": "2026-12-07"
     },
     {
       "id": "burgerking",
@@ -5909,7 +5853,7 @@
         {
           "title": "Vポイント：提携先ページ",
           "url": "https://t-point.tsite.jp/store/list/freshnessburger/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "三井住友銀行：OliveのVポイント還元率（対象のコンビニ・飲食店）",
@@ -5927,7 +5871,7 @@
           "checkedAt": "2026-11-13"
         }
       ],
-      "checkedAt": "2026-12-06"
+      "checkedAt": "2026-12-07"
     },
     {
       "id": "excelsior",
@@ -6072,12 +6016,12 @@
         {
           "title": "Vポイント：提携先ページ",
           "url": "https://t-point.tsite.jp/store/list/excelsior/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "dポイントクラブ：加盟店ページ",
           "url": "https://dpoint.docomo.ne.jp/static/store/8115/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "三井住友銀行：OliveのVポイント還元率（対象のコンビニ・飲食店）",
@@ -6095,7 +6039,7 @@
           "checkedAt": "2026-11-13"
         }
       ],
-      "checkedAt": "2026-12-06"
+      "checkedAt": "2026-12-07"
     },
     {
       "id": "steak-gusto",
@@ -6245,17 +6189,17 @@
         {
           "title": "楽天ポイントカード：加盟店ページ",
           "url": "https://pointcard.rakuten.co.jp/partner/skylark_steak_gusto/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "Vポイント：提携先ページ",
           "url": "https://t-point.tsite.jp/store/list/steak/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "dポイントクラブ：加盟店ページ",
           "url": "https://dpoint.docomo.ne.jp/static/store/335894/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "三井住友銀行：OliveのVポイント還元率（対象のコンビニ・飲食店）",
@@ -6279,7 +6223,7 @@
           "checkedAt": "2026-11-13"
         }
       ],
-      "checkedAt": "2026-12-06"
+      "checkedAt": "2026-12-07"
     },
     {
       "id": "pronto",
@@ -6388,12 +6332,12 @@
         {
           "title": "楽天ポイントカード：加盟店ページ",
           "url": "https://pointcard.rakuten.co.jp/partner/pronto/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "dポイントクラブ：加盟店ページ",
           "url": "https://dpoint.docomo.ne.jp/static/store/360162/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "PayPay：使えるお店（主なご利用可能店舗）",
@@ -6412,7 +6356,7 @@
           "checkedAt": "2026-11-13"
         }
       ],
-      "checkedAt": "2026-12-06"
+      "checkedAt": "2026-12-07"
     },
     {
       "id": "ueshima",
@@ -6521,7 +6465,7 @@
         {
           "title": "dポイントクラブ：加盟店ページ",
           "url": "https://dpoint.docomo.ne.jp/static/store/114745/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "PayPay：使えるお店（主なご利用可能店舗）",
@@ -6540,7 +6484,7 @@
           "checkedAt": "2026-11-13"
         }
       ],
-      "checkedAt": "2026-12-06"
+      "checkedAt": "2026-12-07"
     },
     {
       "id": "hoshino",
@@ -7025,12 +6969,12 @@
         {
           "title": "楽天ポイントカード：加盟店ページ",
           "url": "https://pointcard.rakuten.co.jp/partner/hands/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "dポイントクラブ：加盟店ページ",
           "url": "https://dpoint.docomo.ne.jp/static/store/13930/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "PayPay：使えるお店（主なご利用可能店舗）",
@@ -7049,7 +6993,7 @@
           "checkedAt": "2026-11-13"
         }
       ],
-      "checkedAt": "2026-12-06"
+      "checkedAt": "2026-12-07"
     },
     {
       "id": "francfranc",
@@ -7487,7 +7431,7 @@
         {
           "title": "dポイントクラブ：加盟店ページ",
           "url": "https://dpoint.docomo.ne.jp/static/store/400911/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "PPIH：ドン・キホーテで利用可能な支払い方法（FAQ）",
@@ -7496,7 +7440,7 @@
           "checkedAt": "2026-11-13"
         }
       ],
-      "checkedAt": "2026-12-06"
+      "checkedAt": "2026-12-07"
     },
     {
       "id": "nitori",
@@ -7714,7 +7658,7 @@
         {
           "title": "楽天ポイントカード：加盟店ページ",
           "url": "https://pointcard.rakuten.co.jp/partner/tokyu-dept/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "PayPay：使えるお店（主なご利用可能店舗）",
@@ -7733,7 +7677,7 @@
           "checkedAt": "2026-11-13"
         }
       ],
-      "checkedAt": "2026-12-06"
+      "checkedAt": "2026-12-07"
     },
     {
       "id": "odakyu-dept",
@@ -7841,7 +7785,7 @@
         {
           "title": "dポイントクラブ：加盟店ページ",
           "url": "https://dpoint.docomo.ne.jp/static/store/323546/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "PayPay：使えるお店（主なご利用可能店舗）",
@@ -7860,7 +7804,7 @@
           "checkedAt": "2026-11-13"
         }
       ],
-      "checkedAt": "2026-12-06"
+      "checkedAt": "2026-12-07"
     },
     {
       "id": "tsutaya",
@@ -7961,7 +7905,7 @@
         {
           "title": "Vポイント：提携先ページ",
           "url": "https://t-point.tsite.jp/store/list/tsutaya/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "Vポイント：提携先ページ",
@@ -7980,7 +7924,7 @@
           "checkedAt": "2026-11-13"
         }
       ],
-      "checkedAt": "2026-12-06"
+      "checkedAt": "2026-12-07"
     },
     {
       "id": "kinokuniya",
@@ -8082,7 +8026,7 @@
         {
           "title": "Vポイント：提携先ページ",
           "url": "https://t-point.tsite.jp/store/list/kinokuniya/",
-          "checkedAt": "2026-12-06"
+          "checkedAt": "2026-12-07"
         },
         {
           "title": "dポイントクラブ：加盟店ページ",
@@ -8101,7 +8045,7 @@
           "checkedAt": "2026-11-13"
         }
       ],
-      "checkedAt": "2026-12-06"
+      "checkedAt": "2026-12-07"
     },
     {
       "id": "toho",
