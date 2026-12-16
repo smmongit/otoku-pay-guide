@@ -5,55 +5,10 @@
     "note": "1件＝1チェーン。公式情報で確認した内容のみ。調べた日付は各チェーンの checkedAt。",
     "sourcePolicy": "sources[].via がある項目は、公式ページをクラウドから直接閲覧できず、検索結果の抜粋で確認したもの",
     "autoUpdate": {
-      "at": "2026-12-15T15:25:07.155Z",
+      "at": "2026-12-16T09:30:01.206Z",
       "date": "2026-12-16",
       "checked": 85,
-      "changed": [
-        {
-          "where": "資生堂オンラインストア（リーベイツ）",
-          "from": {
-            "rate": 10,
-            "basis": "tax_excluded"
-          },
-          "to": {
-            "rate": 7,
-            "basis": "tax_excluded"
-          }
-        },
-        {
-          "where": "大丸松坂屋オンラインストア（リーベイツ）",
-          "from": {
-            "rate": 7.5,
-            "basis": "tax_excluded"
-          },
-          "to": {
-            "rate": 6,
-            "basis": "tax_excluded"
-          }
-        },
-        {
-          "where": "Booking.com（リーベイツ）",
-          "from": {
-            "rate": 4,
-            "basis": "tax_excluded"
-          },
-          "to": {
-            "rate": 3,
-            "basis": "tax_excluded"
-          }
-        },
-        {
-          "where": "エクスペディア（ホテル）（リーベイツ）",
-          "from": {
-            "rate": 6,
-            "basis": "tax_excluded"
-          },
-          "to": {
-            "rate": 3,
-            "basis": "tax_excluded"
-          }
-        }
-      ],
+      "changed": [],
       "issues": []
     }
   },
